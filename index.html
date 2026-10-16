@@ -20,7 +20,6 @@
 </head>
 <body>
 
-  <!-- navbar -->
   <header class="header" id="header">
     <div class="wrap header-inner">
       <a href="#home" class="brand">Vansh Sharma</a>
@@ -44,7 +43,7 @@
   </header>
 
   <main>
-    <!-- hero -->
+
     <section id="home" class="hero">
       <div class="wrap hero-grid">
         <div class="hero-copy">
@@ -78,43 +77,6 @@
       </div>
     </section>
 
-    <!-- highlights -->
-    <section class="bento-sec" aria-label="Highlights">
-      <div class="wrap bento">
-        <div class="tile tile-wide">
-          <h3>Frontend to database, end to end.</h3>
-          <div>
-            <p>React interfaces, Spring Boot REST APIs and MySQL data, built as one working product.</p>
-            <div class="flow"><span>React</span><i></i><span>Spring Boot</span><i></i><span>MySQL</span></div>
-          </div>
-        </div>
-        <div class="tile"><p class="tile-num" data-count="7.42" data-dec="2">7.42</p><p>CGPA in B.Tech, AI &amp; Robotics</p></div>
-        <div class="tile"><p class="tile-num" data-count="100" data-suffix="+">100+</p><p>LeetCode problems solved</p></div>
-        <div class="tile tile-wide"><p class="tile-num">2nd</p><p>Inter-House Code Debugging Championship 2026, GGITS Jabalpur</p></div>
-        <div class="tile tile-wide"><p class="tile-num" data-count="3">3</p><p>Certifications from Johns Hopkins, Meta and AWS courses on Coursera</p></div>
-      </div>
-    </section>
-
-    <!-- about -->
-    <section id="about" class="section">
-      <div class="wrap">
-        <h2>About</h2>
-        <div class="about-grid">
-          <div class="prose">
-            <p>I'm a third-year B.Tech student in Artificial Intelligence and Robotics at GGITS, Jabalpur, with a focus on full stack web development.</p>
-            <p>I enjoy building clean, user-friendly applications, from the interface down to the API and database. I believe in consistency over motivation: showing up every day to learn a little more and build a little better.</p>
-            <p>Outside of projects, I practise problem solving on LeetCode and have solved 100+ problems on strings, patterns and arrays.</p>
-          </div>
-          <dl class="facts">
-            <div><dt>Location</dt><dd>Jabalpur, Madhya Pradesh</dd></div>
-            <div><dt>Degree</dt><dd>B.Tech, AI &amp; Robotics (2023–2027)</dd></div>
-            <div><dt>CGPA</dt><dd>7.42</dd></div>
-            <div><dt>Status</dt><dd>Open to internships and full-time roles</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
     <!-- skills -->
     <section id="skills" class="section">
       <div class="wrap">
@@ -140,55 +102,60 @@
       </div>
     </section>
 
-    <!-- projects -->
-    <section id="projects" class="section">
-      <div class="wrap">
-        <h2>Projects</h2>
-        <div class="projects">
-          <article class="project">
-            <div class="project-head">
-              <h3>Expense Splitter App</h3>
-              <p class="stack">JavaScript, React, Node.js, MongoDB</p>
-            </div>
-            <div>
-              <p>A web app for splitting expenses among multiple people, with real-time balance tracking.</p>
-              <ul>
-                <li>Group creation, expense logging and automatic debt calculation.</li>
-                <li>Responsive interface and backend APIs designed for efficient data handling.</li>
-              </ul>
-            </div>
-          </article>
+ <section id="projects" class="section">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="projects">
 
-          <article class="project">
-            <div class="project-head">
-              <h3>Weather App</h3>
-              <p class="stack">HTML, CSS, JavaScript, OpenWeather API</p>
-            </div>
-            <div>
-              <p>A forecasting app that shows live weather for any location you search.</p>
-              <ul>
-                <li>Fetches temperature, humidity and conditions from an external API.</li>
-                <li>Clean, responsive interface with search.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project">
-            <div class="project-head">
-              <h3>This Portfolio</h3>
-              <p class="stack">HTML, CSS, JavaScript</p>
-            </div>
-            <div>
-              <p>Hand-coded, responsive personal site with light and dark themes and a working contact form.</p>
-              <p class="project-links">
-                <a href="https://github.com/vansh-sharma-eng/portfolio_web" target="_blank" rel="noopener noreferrer">Source code</a>
-              </p>
-            </div>
-          </article>
+      <article class="project">
+        <div class="project-head">
+          <h3>Job Tracker</h3>
+          <p class="stack">React, Spring Boot, MySQL, REST APIs</p>
         </div>
-        <p class="more"><a href="https://github.com/vansh-sharma-eng" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">See more on GitHub</a></p>
-      </div>
-    </section>
+        <div>
+          <p>A full-stack application for managing the job search process, from saved listings to final offers, in one dashboard.</p>
+          <ul>
+            <li>Tracks applications through stages (Applied, Interview, Offer, Rejected) with status updates and notes.</li>
+            <li>Spring Boot REST APIs with a normalized MySQL schema for storing applications, companies and follow-up dates.</li>
+            <li>React frontend with search, filters and a responsive layout.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Employee Management System</h3>
+          <p class="stack">React, Spring Boot, MySQL, JPA/Hibernate</p>
+        </div>
+        <div>
+          <p>A full-stack system for managing employee records and organizational data through a clean admin interface.</p>
+          <ul>
+            <li>Complete CRUD operations for employees, departments and roles.</li>
+            <li>Layered backend architecture (controller, service, repository) with validation and error handling.</li>
+            <li>Relational MySQL database with search and filtering on the frontend.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>API Gatekeeper</h3>
+          <p class="stack">Java, Spring Boot, REST APIs</p>
+        </div>
+        <div>
+          <p>A gateway service that sits in front of backend APIs and controls how each incoming request is processed before it reaches them.</p>
+          <ul>
+            <li>Request pipeline that handles authentication, validation and routing.</li>
+            <li>Rate limiting to protect backend services from abuse and traffic spikes.</li>
+            <li>Request logging for monitoring and debugging.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+    <p class="more"><a href="https://github.com/vansh-sharma-eng" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">See more on GitHub</a></p>
+  </div>
+</section>
 
     <!-- education -->
     <section id="education" class="section">
@@ -216,7 +183,7 @@
             <h3>Achievements</h3>
             <ul class="list">
               <li>2nd place, Inter-House Code Debugging Championship 2026, GGITS Jabalpur</li>
-              <li>100+ DSA problems solved on LeetCode</li>
+              <li>200+ DSA problems solved on LeetCode</li>
             </ul>
           </div>
         </div>
