@@ -25,7 +25,7 @@ export default function Projects() {
                   <div className="project-links">
                     {project.liveUrl && (
                       <a
-                        href={https://job-tracker-three-bice.vercel.app/}
+                        href={project.liveUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn btn-small"
@@ -35,7 +35,7 @@ export default function Projects() {
                     )}
                     {project.githubUrl && (
                       <a
-                        href={https://github.com/vansh-sharma-eng/JobTracker.git}
+                        href={project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn btn-small btn-ghost"
