@@ -47,8 +47,8 @@ export const PROJECTS = [
       'Spring Boot REST APIs with a normalized MySQL schema for storing applications, companies, and follow-up dates.',
       'React frontend with search, filters, and a responsive layout.',
     ],
-    liveUrl: 'https://job-tracker-live.vercel.app',
-    githubUrl: 'https://github.com/vansh-sharma-eng/job-tracker',
+    liveUrl: 'https://job-tracker-three-bice.vercel.app/',
+    githubUrl: 'https://github.com/vansh-sharma-eng/JobTracker.git',
   },
   {
     number: '02',
