@@ -41,6 +41,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 76px;
+  overflow-x: hidden;
 }
 
 body {
@@ -48,6 +49,7 @@ body {
   background: var(--bg);
   color: var(--ink);
   font: 400 16px/1.68 var(--sans);
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   user-select: none;
   -webkit-user-select: none;
@@ -583,11 +585,11 @@ button {
   overflow: hidden;
 }
 
-.cert-preview iframe {
+.cert-preview img {
   width: 100%;
   height: 100%;
-  border: 0;
-  pointer-events: none;
+  object-fit: cover;
+  object-position: top center;
   display: block;
 }
 
@@ -765,12 +767,28 @@ button {
 
 /* Responsive */
 @media (max-width: 780px) {
+  .wrap {
+    width: min(100% - 1.75rem, var(--max-w));
+  }
+
+  .section {
+    padding: 3.25rem 0;
+  }
 
   .hero-grid,
   .project-card,
   .contact-grid,
   .skill-row {
     grid-template-columns: 1fr;
+  }
+
+  .cert-card {
+    flex: 0 0 82vw;
+    max-width: 300px;
+  }
+
+  .cert-card:hover {
+    transform: none;
   }
 
   .edu-card {
@@ -800,5 +818,15 @@ button {
 
   .nav.open {
     display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .wrap {
+    width: min(100% - 1.5rem, var(--max-w));
+  }
+
+  .cert-card {
+    flex: 0 0 85vw;
   }
 }

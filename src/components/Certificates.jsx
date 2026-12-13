@@ -48,11 +48,10 @@ export default function Certificates() {
                 className="cert-preview"
                 aria-label={`Preview ${cert.title}`}
               >
-                <iframe
-                  src={`${cert.url}#toolbar=0&navpanes=0&scrollbar=0&view=FitH`}
-                  title={cert.title}
+                <img
+                  src={cert.preview}
+                  alt={`${cert.title} certificate`}
                   loading="lazy"
-                  tabIndex={-1}
                 />
               </a>
               <div className="cert-content">
